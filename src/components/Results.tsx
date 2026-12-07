@@ -49,13 +49,7 @@ export function ResultsComponent({ common, scientific, quickFacts, learnMore, re
             <li
               key={reference.id}
             >
-              {reference.author}.{" "}
-              <em>{reference.title}</em>.
-              {reference.publisher &&
-                ` ${reference.publisher}.`}
-              {reference.year &&
-                ` ${reference.year}.`}
-              {" "}
+              {reference.citation}
               {reference.url && (
                 <a
                     className='viewSource'

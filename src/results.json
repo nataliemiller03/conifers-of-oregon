@@ -17,6 +17,14 @@
         {
           "text": "Pine cones are woody, egg-shaped and have thick, tough scales. Their size varies considerably between species.",
           "citations": [1]
+        },
+        {
+          "text": "Lodgepole pine stands are an important habitat for Black-backed Woodpeckers, a keystone species in Central Oregon.",
+          "citations": [3]
+        },
+        {
+          "text": "Lodgepole pine is extremely tolerant to frost and regenerates quickly following disturbance, with frequent cone crops and an extensive seed fall.",
+          "citations": [4]
         }
       ],
       "learnMore": {
@@ -65,6 +73,10 @@
         {
           "text": "Two larch species are native to the Pacific Northwest: western larch and subalpine larch.",
           "citations": [1]
+        },
+        {
+          "text": "Western larch is an important pioneer species in areas with deep soil.",
+          "citations": [4]
         }
       ],
       "learnMore": {
@@ -111,8 +123,12 @@
           "citations": [2]
         },
         {
-          "text": "Species that are commonly found in Oregon are: California juniper, Common juniper, Rocky Mountain juniper, and Western juniper. ",
+          "text": "Species that are commonly found in Oregon are: California juniper, Common juniper, Rocky Mountain juniper, and Western juniper.",
           "citations": [1]
+        },
+        {
+          "text": "Western juniper is often found in the understory of ponderosa pine forests. Coyotes, mule deer, and kit foxes often eat its berries, and it is an important part of Native traditional medicine.",
+          "citations": [4, 6]
         }
       ],
       "learnMore": {
@@ -201,6 +217,9 @@
         {
           "text": "Two hemlock species are native to the Pacific Northwest: western hemlock and mountain hemlock.",
           "citations": [1]
+        }, {
+          "text": "Western hemlock is often found in the Coast Range along with Douglas-fir trees.",
+          "citations": [4]
         }
       ],
       "learnMore": {
@@ -223,8 +242,8 @@
           "citations": [1]
         },
         {
-          "text": "Douglas-fir is Oregon's state tree and is one of the most important timber trees in the Pacific Northwest.",
-          "citations": [1]
+          "text": "Douglas-fir is Oregon's state tree and is one of the most important timber trees in the Pacific Northwest. It is the most commply planted tree during reforestation projects.",
+          "citations": [1, 4]
         }
       ],
       "learnMore": {
@@ -345,6 +364,10 @@
         {
           "text": "Despite having many commercial uses, 80% of redwood forests are protected.",
           "citations": [1]
+        },
+        {
+          "text": "Coast redwoods are highly resilient to high-severity fires, surviving due to their ability to resprout from the base and trunk.",
+          "citations": [5]
         }
       ],
       "learnMore": {
@@ -357,16 +380,28 @@
   "references": [
     {
         "id": 1,
-        "author": "Edward C. Jensen",
-        "title" : "Trees to Know in Oregon and Washington",
-        "year": 2020
+        "citation": "Jensen, Edward C. Trees to Know in Oregon and Washington. Oregon State University Extension Service, 2020."
     },
     {
       "id": 2,
-      "author": "Oregon State University, College of Forestry",
-      "title": "Common Trees of the Pacific Northwest",
-      "year": null,
+      "citation": "“Common Trees of the Pacific Northwest.” Common Trees of the Pacific Northwest, Oregon State Forestry, treespnw.forestry.oregonstate.edu/.",
       "url": "https://treespnw.forestry.oregonstate.edu/"
+    },
+    {
+      "id": 3,
+      "citation": "Kerstens, Mark E., et al. “A Keystone Species Underscores the Importance of Old Trees and Deadwood in Green Sierra Lodgepole Pine Forests of the Oregon Cascades.” Forest Ecology and Management, vol. 619, Nov. 2026, p. 124084, https://doi.org/10.1016/j.foreco.2026.124084."
+    },
+    {
+      "id": 4,
+      "citation": "Christiansen, Alicia, et al. 'Reforestation in Oregon.' Tree Planters' Notes 66.2 (2023): 4-27."
+    },
+    {
+      "id": 5,
+      "citation": "Keeley, Jon E., and Juli G. Pausas. “Sequoia and Sequoiadendron : Two Paleoendemic Megatrees With Markedly Different Adaptive Responses to Recent High‐Severity Fires.” American Journal of Botany, vol. 112, no. 10, Sept. 2025, https://doi.org/10.1002/ajb2.70089."
+    }, 
+    { 
+      "id": 6,
+      "citation": "Swor, Kathy, et al. 'Chemical Composition of the Foliar Essential Oil of Juniperus Occidentalis Var. Occidentalis From Southeastern Oregon.'' American Journal of Essential Oils and Natural Products, vol. 12, no. 1, Jan. 2024, pp. 01–08, https://doi.org/10.22271/23219114.2024.v12.i1a.258."
     }
   ]
 }
