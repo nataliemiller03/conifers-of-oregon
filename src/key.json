@@ -6,7 +6,6 @@
                 "id": "1a",
                 "title": "needle-like leaves",
                 "destination": "2",
-                "is_final": false,
                 "img": "needles"
             },
             {
@@ -14,7 +13,6 @@
                 "title": "scale-like leaves",
                 "hint": "leaves are flattened and overlapping",
                 "destination": "3",
-                "is_final": false,
                 "img": "scales"
             }
         ]
@@ -26,14 +24,12 @@
                 "id": "2a",
                 "title": "needles clustered",
                 "destination": "4",
-                "is_final": false,
                 "img": "bundles"
             },
             {
                 "id": "2b",
                 "title": "needles not clustered",
                 "destination": "5",
-                "is_final": false,
                 "img": "single"
             }
         ]
@@ -45,14 +41,12 @@
                 "id": "3a",
                 "title": "all leaves short and sharp",
                 "destination": "giant_sequoia",
-                "is_final": true,
                 "img": "sequoia"
             },
             {
                 "id": "3b",
                 "title": "some leaves not sharp",
                 "destination": "6",
-                "is_final": false,
                 "img": "soft_scales"
             }
         ]
@@ -64,14 +58,12 @@
                 "id": "4a",
                 "title": "clusters of 2-5 needles",
                 "destination": "pine",
-                "is_final": true,
                 "img": "bundles"
             },
             {
                 "id": "4b",
                 "title": "clusters greater than 10",
                 "destination": "7",
-                "is_final": false,
                 "img": "ten_needles"
             }
         ]
@@ -83,14 +75,12 @@
                 "id": "5a",
                 "title": "needles short and sharp",
                 "destination": "giant_sequoia",
-                "is_final": true,
                 "img": "sequoia"
             },
             {
                 "id": "5b",
                 "title": "needles longer than 1/2\"",
                 "destination": "8",
-                "is_final": false,
                 "img": "soft_needles"
             }
         ]
@@ -102,15 +92,13 @@
                 "id": "6a",
                 "title": "cones round",
                 "destination": "9",
-                "img": "alaska_cedar_cone",
-                "is_final": false
+                "img": "alaska_cedar_cone"
             },
             {
                 "id": "6b",
                 "title": "cones not round",
                 "destination": "10",
-                "img": "incense_cedar_cone",
-                "is_final": false
+                "img": "incense_cedar_cone"
             }
         ]
     },
@@ -121,16 +109,14 @@
                 "id": "7a",
                 "title": "needles soft & deciduous",
                 "help": "deciduous refers to needles or leaves that fall off annually and regrow",
-                "destination": "larch",
-                "is_final": true,
+                "destination": "larch", 
                 "img": "soft_needles"
             },
             {
                 "id": "7b",
                 "title": "needles stiff & evergreen",
                 "destination": "true_cedar",
-                "img": "true_cedar",
-                "is_final": true
+                "img": "true_cedar"
             }
         ]
     },
@@ -141,13 +127,15 @@
                 "id": "8a",
                 "title": "tiny pegs on twigs",
                 "destination": "11",
-                "is_final": false
+                "img": "spruce_pegs"
+                
             },
             {
                 "id": "8b",
                 "title": "no tiny pegs on twigs",
                 "destination": "12",
-                "is_final": false
+                "img": "doug_fir_branch"
+                
             }
         ]
     },
@@ -158,14 +146,15 @@
                 "id": "9a",
                 "title": "mature cones small and leathery, green or blue",
                 "destination": "juniper",
-                "img": "juniper_cones",
-                "is_final": true
+                "img": "juniper_cones"
+                
             },
             {
                 "id": "9b",
                 "title": "mature cones woody",
-                "destination": "13",
-                "is_final": false
+                "img": "woody_cones",
+                "destination": "13"
+                
             }
         ]
     },
@@ -176,15 +165,14 @@
                 "id": "10a",
                 "title": "cones resemble rosebuds",
                 "destination": "redcedar_arborvitae",
-                "is_final": true,
                 "img": "rosebud_cones"
             },
             {
                 "id": "10b",
                 "title": "cones resemble duck's bill",
                 "destination": "incense_cedar",
-                "img": "incense_cedar_cone",
-                "is_final": true
+                "img": "incense_cedar_cone"
+                
             }
         ]
     },
@@ -195,13 +183,13 @@
                 "id": "11a",
                 "title": "pegs square, needles sharp",
                 "destination": "spruce",
-                "is_final": true
+                "img": "sitka_spruce"
             },
             {
                 "id": "11b",
                 "title": "pegs rounded, needles blunt",
                 "destination": "hemlock",
-                "is_final": true
+                "img": "hemlock_branch"
             }
         ]
     },
@@ -212,13 +200,15 @@
                 "id": "12a",
                 "title": "buds large and pointed",
                 "destination": "douglas_fir",
-                "is_final": true
+                "img": "doug_fir_branch"
+                
             },
             {
                 "id": "12b",
-                "title": "buds small and rounded?",
-                "destination": "14",
-                "is_final": false
+                "title": "buds small and rounded",
+                "img": "abies_buds",
+                "destination": "14"
+                
             }
         ]
     },
@@ -228,14 +218,14 @@
             {
                 "id": "13a",
                 "title": "cones under 1/2 inch diameter",
-                "destination": "white_cedar_alaska_cedar",
-                "is_final": true
+                "destination": "alaska_cedar",
+                "img": "alaska_cedar_cone"
             },
             {
                 "id": "13b",
                 "title": "cones over 1/2 inch diameter",
                 "destination": "cypress",
-                "is_final": true
+                "img": "cypress_cones"
             }
         ]
     },
@@ -246,13 +236,15 @@
                 "id": "14a",
                 "title": "terminal buds round and clustered",
                 "destination": "true_fir",
-                "is_final": true
+                "img": "abies_buds"
+                
             },
             {
                 "id": "14b",
                 "title": "terminal buds not clustered",
                 "destination": "15",
-                "is_final": false
+                "img": "redwood_buds"
+                
             }
         ]
     },
@@ -263,13 +255,14 @@
                 "id": "15a",
                 "title": "needles white underneath",
                 "destination": "16",
-                "is_final": false
+                "img": "redwood_needles"
             },
             {
                 "id": "15b",
                 "title": "needles green underneath",
-                "destination": "yew",
-                "is_final": true
+                "img": "yew_needles_under",
+                "destination": "yew"
+                
             }
         ]
     },
@@ -280,13 +273,14 @@
                 "id": "16a",
                 "title": "needles pointed",
                 "destination": "redwood",
-                "is_final": true
+                "img": "redwood_needles"
+                
             },
             {
                 "id": "16b",
                 "title": "needles blunt",
                 "destination": "hemlock",
-                "is_final": true
+                "img": "hemlock_needles"
             }
         ]
     }

@@ -1,0 +1,17 @@
+h3.subtitle {
+    text-align: left;
+    margin-top: 3rem;
+    margin-bottom: 1rem;
+    color: #efe4bd;
+}
+
+.learnMore,
+.viewSource {
+    color: #efe4bd;
+    font-weight: bold;
+}
+
+.learnMore {
+    margin-top: 2rem;
+     display: inline-block;
+}

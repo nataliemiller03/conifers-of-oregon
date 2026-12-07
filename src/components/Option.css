@@ -8,6 +8,10 @@
     color: #202f24;
     max-width: 300px;
     box-sizing: border-box;
+    min-height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .imageWrapper {

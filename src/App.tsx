@@ -1,9 +1,8 @@
-// import './App.css';
 import keyData from './key.json';
 import resultsData from './results.json'
 import { useEffect, useState } from "react";
 import { OptionComponent } from './components/Option';
-import { getResultById } from './components/results';
+import { ResultsComponent } from './components/Results';
 import './App.css';
 
 function readStepFromUrl() {
@@ -39,7 +38,7 @@ export function App() {
     keyData.find(item => item.id === id);
 
   const getResultDataById = (id: string) => 
-    resultsData.find(item => item.id === id);
+    resultsData.results.find(item => item.id === id);
 
   const currentStep = getKeyDataById(step);
   const currentResult = getResultDataById(step);
@@ -53,13 +52,10 @@ export function App() {
   }
 
   if (currentResult) {
-    const resultContent = getResultById(currentResult.id)
+    const referencesData = resultsData.references;
+    const { common, scientific, quickFacts, learnMore } = currentResult;
     return (
-      <div className="container">
-        <h1 className="pageTitle libreBaskerville">You're looking at a {currentResult.common}</h1>
-        {currentResult.scientific && <h2 className="subtitle libreBaskerville italic">({currentResult.scientific})</h2>}
-        {resultContent && resultContent}
-      </div>
+      <ResultsComponent common={common} scientific={scientific} quickFacts={quickFacts} learnMore={learnMore} referencesData = {referencesData} />
     );
   }
 

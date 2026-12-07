@@ -1,82 +1,372 @@
-[
+
+{
+  "results": [
     {
-        "id": "pine",
-        "common": "Pine",
-        "scientific": "Pinus"
+      "id": "pine",
+      "common": "Pine",
+      "scientific": "Pinus",
+      "quickFacts": [
+        {
+        "text": "Pines are the most common conifer, with over 30 species native to North America.",
+        "citations": [1]
+        },
+        {
+          "text": "Pine needles grow in bundles, usually containing 2 to 5 needles.",
+          "citations": [1]
+        },
+        {
+          "text": "Pine cones are woody, egg-shaped and have thick, tough scales. Their size varies considerably between species.",
+          "citations": [1]
+        }
+      ],
+      "learnMore": {
+        "title": "Pine (Pinus)",
+        "url": "https://treespnw.forestry.oregonstate.edu/conifer_genera/pine.html",
+        "source": "Oregon State University"
+      }
     },
     {
-        "id": "giant_sequoia",
-        "scientific": "Sequoiadendron giganteum",
-        "common": "Giant Sequoia"
+      "id": "giant_sequoia",
+      "scientific": "Sequoiadendron giganteum",
+      "common": "Giant Sequoia",
+      "quickFacts": [
+        {
+          "text": "Giant sequoias are among the largest trees on Earth and are some of the oldest oldest, commonly living 2000 - 3000 years.",
+          "citations": [1]
+        },
+        {
+          "text": "Although they are not native to Oregon, Giant sequoias are commonly seen planted in parks and natural areas in the Pacific Northwest.",
+          "citations": [1]
+        },
+        {
+          "text": "Giant sequoias have thick, fibrous, reddish-brown bark that helps protect them from insects, disease, and fire.",
+          "citations": [1]
+        }
+      ],
+      "learnMore": {
+        "title": "Giant Sequoia (Sequoiadendron)",
+        "url": "https://treespnw.forestry.oregonstate.edu/conifer_genera/giant_sequoia.html",
+        "source": "Oregon State University"
+      }
     },
     {
-        "id": "larch",
-        "scientific": "Larix",
-        "common": "Larch"
+      "id": "larch",
+      "scientific": "Larix",
+      "common": "Larch",
+      "quickFacts": [
+        {
+          "text": "Unlike most conifers, larches are deciduous and lose their needles every fall. Before dropping, their needles turn a brilliant golden yellow.",
+          "citations": [2]
+        },
+        {
+          "text": "Larch needles grow in dense clusters on wooden pegs resembling barrels",
+          "citations": [1]
+        },
+        {
+          "text": "Two larch species are native to the Pacific Northwest: western larch and subalpine larch.",
+          "citations": [1]
+        }
+      ],
+      "learnMore": {
+        "title": "Larch (Larix)",
+        "url": "https://treespnw.forestry.oregonstate.edu/conifer_genera/larch.html",
+        "source": "Oregon State University"
+      }
     },
     {
-        "id": "true_cedar",
-        "scientific": "Cedrus",
-        "common": "True Cedar"
+      "id": "true_cedar",
+      "scientific": "Cedrus",
+      "common": "True Cedar",
+      "quickFacts": [
+        {
+          "text": "True cedars are native to the Mediterranean and Himalayan regions, but several species are popular ornamental plants in the Pacific Northwest. Popular species include: Deodar cedar, Atlantic cedar, and Cedar of Lebanon",
+          "citations": [1]
+        },
+        {
+          "text": "Their needles grow in dense clusters on short, woody shoots.",
+          "citations": [2]
+        },
+        {
+          "text": "Their large, barrel-shaped cones grow upright on branches and break apart as they mature.",
+          "citations": [2]
+        }
+      ],
+      "learnMore": {
+        "title": "True Cedar (Cedrus)",
+        "url": "https://treespnw.forestry.oregonstate.edu/conifer_genera/true_cedar.html",
+        "source": "Oregon State University"
+      }
     },
     {
-        "id": "juniper",
-        "scientific": "Juniperus",
-        "common": "Juniper"
+      "id": "juniper",
+      "scientific": "Juniperus",
+      "common": "Juniper",
+      "quickFacts": [
+        {
+          "text": "Juniper foliage can be either scale-like or needle-like, sometimes appearing together on the same tree.",
+          "citations": [2]
+        },
+        {
+          "text": "Their cones are fleshy and resemble berries, often turning blue when mature.",
+          "citations": [2]
+        },
+        {
+          "text": "Species that are commonly found in Oregon are: California juniper, Common juniper, Rocky Mountain juniper, and Western juniper. ",
+          "citations": [1]
+        }
+      ],
+      "learnMore": {
+        "title": "Juniper (Juniperus)",
+        "url": "https://treespnw.forestry.oregonstate.edu/conifer_genera/juniper.html",
+        "source": "Oregon State University"
+      }
     },
     {
-        "id": "redcedar_arborvitae",
-        "scientific": "Thuja",
-        "common": "Redcedar/Arborvitae"
+      "id": "redcedar_arborvitae",
+      "scientific": "Thuja",
+      "common": "Western redcedar or Arborvitae",
+      "quickFacts": [
+        {
+          "text": "There are five species of Arborvitae, our native species being the Western redcedar. Other species of Arborvitae are commonly planted as hedges.",
+          "citations": [1]
+        },
+        {
+          "text": "Its tiny, scale-like leaves overlap to form flat sprays.",
+          "citations": [2]
+        },
+        {
+          "text": "Its cones are a distinctive, duck-bill shape and stay on the tree long after its seeds are gone.",
+          "citations": [1, 2]
+        }
+      ],
+      "learnMore": {
+        "title": "False Cedars (Calocedrus, Thuja, Chamaecyparis)",
+        "url": "https://treespnw.forestry.oregonstate.edu/conifer_genera/false_cedars.html",
+        "source": "Oregon State University"
+      }
     },
     {
-        "id": "incense_cedar",
-        "scientific": "Calocedrus",
-        "common": "Incense-cedar"
+      "id": "incense_cedar",
+      "scientific": "Calocedrus",
+      "common": "Incense-cedar",
+      "quickFacts": [
+        {
+          "text": "Incense-cedar has fragrant wood that is commonly used for pencils and other wood products.",
+          "citations": [1]
+        },
+        {
+          "text": "Its small cones resemble a ducks bill when closed, and a flying goose when opened.",
+          "citations": [1]
+        }
+      ],
+      "learnMore": {
+        "title": "False Cedars: Incense-cedar and Related Genera",
+        "url": "https://treespnw.forestry.oregonstate.edu/conifer_genera/false_cedars.html",
+        "source": "Oregon State University"
+      }
     },
     {
-        "id": "spruce",
-        "scientific": "Picea",
-        "common": "Spruce"
+      "id": "spruce",
+      "scientific": "Picea",
+      "common": "Spruce",
+      "quickFacts": [
+        {
+          "text": "Their needles are generally stiff, prickly needles on wood pegs.",
+          "citations": [1]
+        },
+        {
+          "text": "Spruce cones hang downward from the branches and usually have thin, papery scales.",
+          "citations": [1]
+        },
+        {
+          "text": "Three spruce species are native to the Pacific Northwest: Sitka spruce, Engelmann spruce, and Brewer spruce.",
+          "citations": [1]
+        }
+      ],
+      "learnMore": {
+        "title": "Spruce (Picea)",
+        "url": "https://treespnw.forestry.oregonstate.edu/conifer_genera/spruce.html",
+        "source": "Oregon State University"
+      }
     },
     {
-        "id": "hemlock",
-        "scientific": "Tsuga",
-        "common": "Hemlock"
+      "id": "hemlock",
+      "scientific": "Tsuga",
+      "common": "Hemlock",
+      "quickFacts": [
+        {
+          "text": "Hemlocks can be identified by their short needles and droopy leaders and branches.",
+          "citations": [1]
+        },
+        {
+          "text": "Two hemlock species are native to the Pacific Northwest: western hemlock and mountain hemlock.",
+          "citations": [1]
+        }
+      ],
+      "learnMore": {
+        "title": "Hemlock (Tsuga)",
+        "url": "https://treespnw.forestry.oregonstate.edu/conifer_genera/hemlock.html",
+        "source": "Oregon State University"
+      }
     },
     {
-        "id": "douglas_fir",
-        "scientific": "Pseudotsuga",
-        "common": "Douglas-fir"
+      "id": "douglas_fir",
+      "scientific": "Pseudotsuga",
+      "common": "Douglas-fir",
+      "quickFacts": [
+        {
+          "text": "Despite its name, Douglas-fir is not a true fir and belongs to its own genus, Pseudotsuga.",
+          "citations": [1]
+        },
+        {
+          "text": "Its cones have distinctive three-pointed bracts that extend beyond the cone scales.",
+          "citations": [1]
+        },
+        {
+          "text": "Douglas-fir is Oregon's state tree and is one of the most important timber trees in the Pacific Northwest.",
+          "citations": [1]
+        }
+      ],
+      "learnMore": {
+        "title": "Douglas-fir (Pseudotsuga)",
+        "url": "https://treespnw.forestry.oregonstate.edu/conifer_genera/douglas_fir.html",
+        "source": "Oregon State University"
+      }
     },
     {
-        "id": "white_cedar_alaska_cedar",
-        "scientific": "",
-        "common": "White Cedar/Alaska Cedar"
+      "id": "alaska_cedar",
+      "scientific": "Callitropsis nootkatensis",
+      "common": "Alaska Cedar",
+      "quickFacts": [
+        {
+          "text": "Alaska cedars are not true cedars.",
+          "citations": [1]
+        },
+        {
+          "text": "Alaska cedar is similar in appearance to Port-Orford-cedar; they are both native to the Pacific Northwest.",
+          "citations": [1]
+        },
+        {
+          "text": "Alaska cedar bark is gray and stringy, often hanging off of the tree.",
+          "citations": [1]
+        }
+      ],
+      "learnMore": {
+        "title": "Callitropsis nootkatensis",
+        "url": "https://landscapeplants.oregonstate.edu/plants/callitropsis-nootkatensis-0",
+        "source": "Oregon State University"
+      }
     },
     {
-        "id": "cypress",
-        "scientific": "",
-        "common": "Cypress"
+      "id": "cypress",
+      "scientific": "Cupressus",
+      "common": "Cypress",
+      "quickFacts": [
+        {
+          "text": "The four cypress found in Oregon are: Baker's cypress, Sargent's cypress, pygmy cypress, and McNab's cypress.",
+          "citations": [1]
+        },
+        {
+          "text": "Cypress in Oregon have many similar qualities: small stature, scale-like leaves, and woody cones.",
+          "citations": [1]
+        },
+        {
+          "text": "Cypresses from other regions are important cultivated plants because they are extremely drought tolerant.",
+          "citations": [2]
+        }
+      ],
+      "learnMore": {
+        "title": "Cypress (Cupressus)",
+        "url": "https://treespnw.forestry.oregonstate.edu/conifer_genera/cypress.html",
+        "source": "Oregon State University"
+      }
     },
     {
-        "id": "true_fir",
-        "scientific": "",
-        "common": "True Fir"
+      "id": "true_fir",
+      "scientific": "Abies",
+      "common": "True Fir",
+      "quickFacts": [
+        {
+          "text": "On the upper branches of the tree, their cones grow upright rather than hanging downward.",
+          "citations": [2]
+        },
+        {
+          "text": "Unlike most conifers, true fir cones break apart while still attached to the tree, releasing their seeds and scales.",
+          "citations": [2]
+        },
+        {
+          "text": "Six true fir species are native to Oregon: California red fir, grand fir, noble fir, Pacific silver fir, subalpine fir, and white fir. ",
+          "citations": [1]
+        }
+      ],
+      "learnMore": {
+        "title": "True Fir (Abies)",
+        "url": "https://treespnw.forestry.oregonstate.edu/conifer_genera/true_fir.html",
+        "source": "Oregon State University"
+      }
     },
     {
-        "id": "yew",
-        "scientific": "Taxus",
-        "common": "Yew"
+      "id": "yew",
+      "scientific": "Taxus",
+      "common": "Yew",
+      "quickFacts": [
+        {
+          "text": "Although they appear similar, yews not technically classified as conifers as they produce an aril rather than a cone.",
+          "citations": [1]
+        },
+        {
+          "text": "Pacific yew is the only yew species native to the Pacific Northwest.",
+          "citations": [1]
+        },
+        {
+          "text": "Their bark is thin, purple, and scaly.",
+          "citations": [2]
+        }
+      ],
+      "learnMore": {
+        "title": "Yew (Taxus)",
+        "url": "https://treespnw.forestry.oregonstate.edu/conifer_genera/yew.html",
+        "source": "Oregon State University"
+      }
     },
     {
-        "id": "redwood",
-        "scientific": "",
-        "common": "Redwood"
-    },
-    {
-        "id": "hemlock",
-        "scientific": "",
-        "common": "Hemlock"
+      "id": "redwood",
+      "scientific": "Sequoia sempervirens",
+      "common": "Redwood",
+      "quickFacts": [
+        {
+          "text": "Redwood is the only living species in the genus Sequoia and is often confused with the giant sequoia and the dawn redwood.",
+          "citations": [1]
+        },
+        {
+          "text": "Redwood needles are needle-like, form two flat rows, and are about 1 inch long.",
+          "citations": [1]
+        },
+        {
+          "text": "Despite having many commercial uses, 80% of redwood forests are protected.",
+          "citations": [1]
+        }
+      ],
+      "learnMore": {
+        "title": "Redwood (Sequoia)",
+        "url": "https://treespnw.forestry.oregonstate.edu/conifer_genera/redwood.html",
+        "source": "Oregon State University"
+      }
     }
-]
+  ],
+  "references": [
+    {
+        "id": 1,
+        "author": "Edward C. Jensen",
+        "title" : "Trees to Know in Oregon and Washington",
+        "year": 2020
+    },
+    {
+      "id": 2,
+      "author": "Oregon State University, College of Forestry",
+      "title": "Common Trees of the Pacific Northwest",
+      "year": null,
+      "url": "https://treespnw.forestry.oregonstate.edu/"
+    }
+  ]
+}
