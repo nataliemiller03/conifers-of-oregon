@@ -20,6 +20,23 @@
   max-height: 300px;
 }
 
+h3.subtitle {
+  text-align: left;
+  color: #efe4bd;
+  margin-top: 3rem;
+  margin-bottom: 1rem;
+}
+
+.learnMore, .viewSource {
+  color: #efe4bd;
+  font-weight: bold;
+}
+
+.learnMore {
+  margin-top: 2rem;
+  display: inline-block;
+}
+
 html, body {
   background-color: #202f24;
   background-image: url("background.2cb48e57.svg");
@@ -113,22 +130,5 @@ li {
     background-position: 0 100%;
     background-size: cover;
   }
-}
-
-h3.subtitle {
-  text-align: left;
-  color: #efe4bd;
-  margin-top: 3rem;
-  margin-bottom: 1rem;
-}
-
-.learnMore, .viewSource {
-  color: #efe4bd;
-  font-weight: bold;
-}
-
-.learnMore {
-  margin-top: 2rem;
-  display: inline-block;
 }
 /*# sourceMappingURL=conifers-of-oregon.9f367d21.css.map */
