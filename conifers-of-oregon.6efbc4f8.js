@@ -19064,7 +19064,6 @@ var prevRefreshSig = globalThis.$RefreshSig$;
 $parcel$ReactRefreshHelpers$161e.prelude(module);
 
 try {
-// import './App.css';
 var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
 parcelHelpers.defineInteropFlag(exports);
 parcelHelpers.export(exports, "App", ()=>App);
@@ -19075,7 +19074,7 @@ var _resultsJson = require("./results.json");
 var _resultsJsonDefault = parcelHelpers.interopDefault(_resultsJson);
 var _react = require("react");
 var _option = require("./components/Option");
-var _results = require("./components/results");
+var _results = require("./components/Results");
 var _appCss = require("./App.css");
 var _s = $RefreshSig$();
 function readStepFromUrl() {
@@ -19101,7 +19100,7 @@ function App() {
         setStep(destination);
     };
     const getKeyDataById = (id)=>(0, _keyJsonDefault.default).find((item)=>item.id === id);
-    const getResultDataById = (id)=>(0, _resultsJsonDefault.default).find((item)=>item.id === id);
+    const getResultDataById = (id)=>(0, _resultsJsonDefault.default).results.find((item)=>item.id === id);
     const currentStep = getKeyDataById(step);
     const currentResult = getResultDataById(step);
     if (!currentStep && !currentResult) return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("main", {
@@ -19109,45 +19108,24 @@ function App() {
             children: "You've caught me cleanin'"
         }, void 0, false, {
             fileName: "src/App.tsx",
-            lineNumber: 50,
+            lineNumber: 49,
             columnNumber: 9
         }, this)
     }, void 0, false, {
         fileName: "src/App.tsx",
-        lineNumber: 49,
+        lineNumber: 48,
         columnNumber: 7
     }, this);
     if (currentResult) {
-        const resultContent = (0, _results.getResultById)(currentResult.id);
-        return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-            className: "container",
-            children: [
-                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("h1", {
-                    className: "pageTitle libreBaskerville",
-                    children: [
-                        "You're looking at a ",
-                        currentResult.common
-                    ]
-                }, void 0, true, {
-                    fileName: "src/App.tsx",
-                    lineNumber: 59,
-                    columnNumber: 9
-                }, this),
-                currentResult.scientific && /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("h2", {
-                    className: "subtitle libreBaskerville italic",
-                    children: [
-                        "(",
-                        currentResult.scientific,
-                        ")"
-                    ]
-                }, void 0, true, {
-                    fileName: "src/App.tsx",
-                    lineNumber: 60,
-                    columnNumber: 38
-                }, this),
-                resultContent && resultContent
-            ]
-        }, void 0, true, {
+        const referencesData = (0, _resultsJsonDefault.default).references;
+        const { common, scientific, quickFacts, learnMore } = currentResult;
+        return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _results.ResultsComponent), {
+            common: common,
+            scientific: scientific,
+            quickFacts: quickFacts,
+            learnMore: learnMore,
+            referencesData: referencesData
+        }, void 0, false, {
             fileName: "src/App.tsx",
             lineNumber: 58,
             columnNumber: 7
@@ -19161,7 +19139,7 @@ function App() {
                 children: "Conifers of Oregon"
             }, void 0, false, {
                 fileName: "src/App.tsx",
-                lineNumber: 68,
+                lineNumber: 64,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("h2", {
@@ -19169,7 +19147,7 @@ function App() {
                 children: "What do you see?"
             }, void 0, false, {
                 fileName: "src/App.tsx",
-                lineNumber: 69,
+                lineNumber: 65,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
@@ -19181,23 +19159,23 @@ function App() {
                             ...option
                         }, void 0, false, {
                             fileName: "src/App.tsx",
-                            lineNumber: 77,
+                            lineNumber: 73,
                             columnNumber: 13
                         }, this)
                     }, option.id, false, {
                         fileName: "src/App.tsx",
-                        lineNumber: 72,
+                        lineNumber: 68,
                         columnNumber: 11
                     }, this))
             }, void 0, false, {
                 fileName: "src/App.tsx",
-                lineNumber: 70,
+                lineNumber: 66,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "src/App.tsx",
-        lineNumber: 67,
+        lineNumber: 63,
         columnNumber: 5
     }, this);
 }
@@ -19211,11 +19189,11 @@ $RefreshReg$(_c, "App");
   globalThis.$RefreshReg$ = prevRefreshReg;
   globalThis.$RefreshSig$ = prevRefreshSig;
 }
-},{"react/jsx-dev-runtime":"dVPUn","./key.json":"k1Svq","./results.json":"63pjB","react":"jMk1U","./components/Option":"6W7ns","./components/results":"bOo5g","./App.css":"6n0o6","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi"}],"k1Svq":[function(require,module,exports,__globalThis) {
-module.exports = JSON.parse("[{\"id\":\"1\",\"options\":[{\"id\":\"1a\",\"title\":\"needle-like leaves\",\"destination\":\"2\",\"is_final\":false,\"img\":\"needles\"},{\"id\":\"1b\",\"title\":\"scale-like leaves\",\"hint\":\"leaves are flattened and overlapping\",\"destination\":\"3\",\"is_final\":false,\"img\":\"scales\"}]},{\"id\":\"2\",\"options\":[{\"id\":\"2a\",\"title\":\"needles clustered\",\"destination\":\"4\",\"is_final\":false,\"img\":\"bundles\"},{\"id\":\"2b\",\"title\":\"needles not clustered\",\"destination\":\"5\",\"is_final\":false,\"img\":\"single\"}]},{\"id\":\"3\",\"options\":[{\"id\":\"3a\",\"title\":\"all leaves short and sharp\",\"destination\":\"giant_sequoia\",\"is_final\":true,\"img\":\"sequoia\"},{\"id\":\"3b\",\"title\":\"some leaves not sharp\",\"destination\":\"6\",\"is_final\":false,\"img\":\"soft_scales\"}]},{\"id\":\"4\",\"options\":[{\"id\":\"4a\",\"title\":\"clusters of 2-5 needles\",\"destination\":\"pine\",\"is_final\":true,\"img\":\"bundles\"},{\"id\":\"4b\",\"title\":\"clusters greater than 10\",\"destination\":\"7\",\"is_final\":false,\"img\":\"ten_needles\"}]},{\"id\":\"5\",\"options\":[{\"id\":\"5a\",\"title\":\"needles short and sharp\",\"destination\":\"giant_sequoia\",\"is_final\":true,\"img\":\"sequoia\"},{\"id\":\"5b\",\"title\":\"needles longer than 1/2\\\"\",\"destination\":\"8\",\"is_final\":false,\"img\":\"soft_needles\"}]},{\"id\":\"6\",\"options\":[{\"id\":\"6a\",\"title\":\"cones round\",\"destination\":\"9\",\"img\":\"alaska_cedar_cone\",\"is_final\":false},{\"id\":\"6b\",\"title\":\"cones not round\",\"destination\":\"10\",\"img\":\"incense_cedar_cone\",\"is_final\":false}]},{\"id\":\"7\",\"options\":[{\"id\":\"7a\",\"title\":\"needles soft & deciduous\",\"help\":\"deciduous refers to needles or leaves that fall off annually and regrow\",\"destination\":\"larch\",\"is_final\":true,\"img\":\"soft_needles\"},{\"id\":\"7b\",\"title\":\"needles stiff & evergreen\",\"destination\":\"true_cedar\",\"img\":\"true_cedar\",\"is_final\":true}]},{\"id\":\"8\",\"options\":[{\"id\":\"8a\",\"title\":\"tiny pegs on twigs\",\"destination\":\"11\",\"is_final\":false},{\"id\":\"8b\",\"title\":\"no tiny pegs on twigs\",\"destination\":\"12\",\"is_final\":false}]},{\"id\":\"9\",\"options\":[{\"id\":\"9a\",\"title\":\"mature cones small and leathery, green or blue\",\"destination\":\"juniper\",\"img\":\"juniper_cones\",\"is_final\":true},{\"id\":\"9b\",\"title\":\"mature cones woody\",\"destination\":\"13\",\"is_final\":false}]},{\"id\":\"10\",\"options\":[{\"id\":\"10a\",\"title\":\"cones resemble rosebuds\",\"destination\":\"redcedar_arborvitae\",\"is_final\":true,\"img\":\"rosebud_cones\"},{\"id\":\"10b\",\"title\":\"cones resemble duck's bill\",\"destination\":\"incense_cedar\",\"img\":\"incense_cedar_cone\",\"is_final\":true}]},{\"id\":\"11\",\"options\":[{\"id\":\"11a\",\"title\":\"pegs square, needles sharp\",\"destination\":\"spruce\",\"is_final\":true},{\"id\":\"11b\",\"title\":\"pegs rounded, needles blunt\",\"destination\":\"hemlock\",\"is_final\":true}]},{\"id\":\"12\",\"options\":[{\"id\":\"12a\",\"title\":\"buds large and pointed\",\"destination\":\"douglas_fir\",\"is_final\":true},{\"id\":\"12b\",\"title\":\"buds small and rounded?\",\"destination\":\"14\",\"is_final\":false}]},{\"id\":\"13\",\"options\":[{\"id\":\"13a\",\"title\":\"cones under 1/2 inch diameter\",\"destination\":\"white_cedar_alaska_cedar\",\"is_final\":true},{\"id\":\"13b\",\"title\":\"cones over 1/2 inch diameter\",\"destination\":\"cypress\",\"is_final\":true}]},{\"id\":\"14\",\"options\":[{\"id\":\"14a\",\"title\":\"terminal buds round and clustered\",\"destination\":\"true_fir\",\"is_final\":true},{\"id\":\"14b\",\"title\":\"terminal buds not clustered\",\"destination\":\"15\",\"is_final\":false}]},{\"id\":\"15\",\"options\":[{\"id\":\"15a\",\"title\":\"needles white underneath\",\"destination\":\"16\",\"is_final\":false},{\"id\":\"15b\",\"title\":\"needles green underneath\",\"destination\":\"yew\",\"is_final\":true}]},{\"id\":\"16\",\"options\":[{\"id\":\"16a\",\"title\":\"needles pointed\",\"destination\":\"redwood\",\"is_final\":true},{\"id\":\"16b\",\"title\":\"needles blunt\",\"destination\":\"hemlock\",\"is_final\":true}]}]");
+},{"react/jsx-dev-runtime":"dVPUn","./key.json":"k1Svq","./results.json":"63pjB","react":"jMk1U","./components/Option":"6W7ns","./App.css":"6n0o6","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi","./components/Results":"4LzOi"}],"k1Svq":[function(require,module,exports,__globalThis) {
+module.exports = JSON.parse("[{\"id\":\"1\",\"options\":[{\"id\":\"1a\",\"title\":\"needle-like leaves\",\"destination\":\"2\",\"img\":\"needles\"},{\"id\":\"1b\",\"title\":\"scale-like leaves\",\"hint\":\"leaves are flattened and overlapping\",\"destination\":\"3\",\"img\":\"scales\"}]},{\"id\":\"2\",\"options\":[{\"id\":\"2a\",\"title\":\"needles clustered\",\"destination\":\"4\",\"img\":\"bundles\"},{\"id\":\"2b\",\"title\":\"needles not clustered\",\"destination\":\"5\",\"img\":\"single\"}]},{\"id\":\"3\",\"options\":[{\"id\":\"3a\",\"title\":\"all leaves short and sharp\",\"destination\":\"giant_sequoia\",\"img\":\"sequoia\"},{\"id\":\"3b\",\"title\":\"some leaves not sharp\",\"destination\":\"6\",\"img\":\"soft_scales\"}]},{\"id\":\"4\",\"options\":[{\"id\":\"4a\",\"title\":\"clusters of 2-5 needles\",\"destination\":\"pine\",\"img\":\"bundles\"},{\"id\":\"4b\",\"title\":\"clusters greater than 10\",\"destination\":\"7\",\"img\":\"ten_needles\"}]},{\"id\":\"5\",\"options\":[{\"id\":\"5a\",\"title\":\"needles short and sharp\",\"destination\":\"giant_sequoia\",\"img\":\"sequoia\"},{\"id\":\"5b\",\"title\":\"needles longer than 1/2\\\"\",\"destination\":\"8\",\"img\":\"soft_needles\"}]},{\"id\":\"6\",\"options\":[{\"id\":\"6a\",\"title\":\"cones round\",\"destination\":\"9\",\"img\":\"alaska_cedar_cone\"},{\"id\":\"6b\",\"title\":\"cones not round\",\"destination\":\"10\",\"img\":\"incense_cedar_cone\"}]},{\"id\":\"7\",\"options\":[{\"id\":\"7a\",\"title\":\"needles soft & deciduous\",\"help\":\"deciduous refers to needles or leaves that fall off annually and regrow\",\"destination\":\"larch\",\"img\":\"soft_needles\"},{\"id\":\"7b\",\"title\":\"needles stiff & evergreen\",\"destination\":\"true_cedar\",\"img\":\"true_cedar\"}]},{\"id\":\"8\",\"options\":[{\"id\":\"8a\",\"title\":\"tiny pegs on twigs\",\"destination\":\"11\",\"img\":\"spruce_pegs\"},{\"id\":\"8b\",\"title\":\"no tiny pegs on twigs\",\"destination\":\"12\",\"img\":\"doug_fir_branch\"}]},{\"id\":\"9\",\"options\":[{\"id\":\"9a\",\"title\":\"mature cones small and leathery, green or blue\",\"destination\":\"juniper\",\"img\":\"juniper_cones\"},{\"id\":\"9b\",\"title\":\"mature cones woody\",\"img\":\"woody_cones\",\"destination\":\"13\"}]},{\"id\":\"10\",\"options\":[{\"id\":\"10a\",\"title\":\"cones resemble rosebuds\",\"destination\":\"redcedar_arborvitae\",\"img\":\"rosebud_cones\"},{\"id\":\"10b\",\"title\":\"cones resemble duck's bill\",\"destination\":\"incense_cedar\",\"img\":\"incense_cedar_cone\"}]},{\"id\":\"11\",\"options\":[{\"id\":\"11a\",\"title\":\"pegs square, needles sharp\",\"destination\":\"spruce\",\"img\":\"sitka_spruce\"},{\"id\":\"11b\",\"title\":\"pegs rounded, needles blunt\",\"destination\":\"hemlock\",\"img\":\"hemlock_branch\"}]},{\"id\":\"12\",\"options\":[{\"id\":\"12a\",\"title\":\"buds large and pointed\",\"destination\":\"douglas_fir\",\"img\":\"doug_fir_branch\"},{\"id\":\"12b\",\"title\":\"buds small and rounded\",\"img\":\"abies_buds\",\"destination\":\"14\"}]},{\"id\":\"13\",\"options\":[{\"id\":\"13a\",\"title\":\"cones under 1/2 inch diameter\",\"destination\":\"alaska_cedar\",\"img\":\"alaska_cedar_cone\"},{\"id\":\"13b\",\"title\":\"cones over 1/2 inch diameter\",\"destination\":\"cypress\",\"img\":\"cypress_cones\"}]},{\"id\":\"14\",\"options\":[{\"id\":\"14a\",\"title\":\"terminal buds round and clustered\",\"destination\":\"true_fir\",\"img\":\"abies_buds\"},{\"id\":\"14b\",\"title\":\"terminal buds not clustered\",\"destination\":\"15\",\"img\":\"redwood_buds\"}]},{\"id\":\"15\",\"options\":[{\"id\":\"15a\",\"title\":\"needles white underneath\",\"destination\":\"16\",\"img\":\"redwood_needles\"},{\"id\":\"15b\",\"title\":\"needles green underneath\",\"img\":\"yew_needles_under\",\"destination\":\"yew\"}]},{\"id\":\"16\",\"options\":[{\"id\":\"16a\",\"title\":\"needles pointed\",\"destination\":\"redwood\",\"img\":\"redwood_needles\"},{\"id\":\"16b\",\"title\":\"needles blunt\",\"destination\":\"hemlock\",\"img\":\"hemlock_needles\"}]}]");
 
 },{}],"63pjB":[function(require,module,exports,__globalThis) {
-module.exports = JSON.parse("[{\"id\":\"pine\",\"common\":\"Pine\",\"scientific\":\"Pinus\"},{\"id\":\"giant_sequoia\",\"scientific\":\"Sequoiadendron giganteum\",\"common\":\"Giant Sequoia\"},{\"id\":\"larch\",\"scientific\":\"Larix\",\"common\":\"Larch\"},{\"id\":\"true_cedar\",\"scientific\":\"Cedrus\",\"common\":\"True Cedar\"},{\"id\":\"juniper\",\"scientific\":\"Juniperus\",\"common\":\"Juniper\"},{\"id\":\"redcedar_arborvitae\",\"scientific\":\"Thuja\",\"common\":\"Redcedar/Arborvitae\"},{\"id\":\"incense_cedar\",\"scientific\":\"Calocedrus\",\"common\":\"Incense-cedar\"},{\"id\":\"spruce\",\"scientific\":\"Picea\",\"common\":\"Spruce\"},{\"id\":\"hemlock\",\"scientific\":\"Tsuga\",\"common\":\"Hemlock\"},{\"id\":\"douglas_fir\",\"scientific\":\"Pseudotsuga\",\"common\":\"Douglas-fir\"},{\"id\":\"white_cedar_alaska_cedar\",\"scientific\":\"\",\"common\":\"White Cedar/Alaska Cedar\"},{\"id\":\"cypress\",\"scientific\":\"\",\"common\":\"Cypress\"},{\"id\":\"true_fir\",\"scientific\":\"\",\"common\":\"True Fir\"},{\"id\":\"yew\",\"scientific\":\"Taxus\",\"common\":\"Yew\"},{\"id\":\"redwood\",\"scientific\":\"\",\"common\":\"Redwood\"},{\"id\":\"hemlock\",\"scientific\":\"\",\"common\":\"Hemlock\"}]");
+module.exports = JSON.parse("{\"results\":[{\"id\":\"pine\",\"common\":\"Pine\",\"scientific\":\"Pinus\",\"quickFacts\":[{\"text\":\"Pines are the most common conifer, with over 30 species native to North America.\",\"citations\":[1]},{\"text\":\"Pine needles grow in bundles, usually containing 2 to 5 needles.\",\"citations\":[1]},{\"text\":\"Pine cones are woody, egg-shaped and have thick, tough scales. Their size varies considerably between species.\",\"citations\":[1]}],\"learnMore\":{\"title\":\"Pine (Pinus)\",\"url\":\"https://treespnw.forestry.oregonstate.edu/conifer_genera/pine.html\",\"source\":\"Oregon State University\"}},{\"id\":\"giant_sequoia\",\"scientific\":\"Sequoiadendron giganteum\",\"common\":\"Giant Sequoia\",\"quickFacts\":[{\"text\":\"Giant sequoias are among the largest trees on Earth and are some of the oldest oldest, commonly living 2000 - 3000 years.\",\"citations\":[1]},{\"text\":\"Although they are not native to Oregon, Giant sequoias are commonly seen planted in parks and natural areas in the Pacific Northwest.\",\"citations\":[1]},{\"text\":\"Giant sequoias have thick, fibrous, reddish-brown bark that helps protect them from insects, disease, and fire.\",\"citations\":[1]}],\"learnMore\":{\"title\":\"Giant Sequoia (Sequoiadendron)\",\"url\":\"https://treespnw.forestry.oregonstate.edu/conifer_genera/giant_sequoia.html\",\"source\":\"Oregon State University\"}},{\"id\":\"larch\",\"scientific\":\"Larix\",\"common\":\"Larch\",\"quickFacts\":[{\"text\":\"Unlike most conifers, larches are deciduous and lose their needles every fall. Before dropping, their needles turn a brilliant golden yellow.\",\"citations\":[2]},{\"text\":\"Larch needles grow in dense clusters on wooden pegs resembling barrels\",\"citations\":[1]},{\"text\":\"Two larch species are native to the Pacific Northwest: western larch and subalpine larch.\",\"citations\":[1]}],\"learnMore\":{\"title\":\"Larch (Larix)\",\"url\":\"https://treespnw.forestry.oregonstate.edu/conifer_genera/larch.html\",\"source\":\"Oregon State University\"}},{\"id\":\"true_cedar\",\"scientific\":\"Cedrus\",\"common\":\"True Cedar\",\"quickFacts\":[{\"text\":\"True cedars are native to the Mediterranean and Himalayan regions, but several species are popular ornamental plants in the Pacific Northwest. Popular species include: Deodar cedar, Atlantic cedar, and Cedar of Lebanon\",\"citations\":[1]},{\"text\":\"Their needles grow in dense clusters on short, woody shoots.\",\"citations\":[2]},{\"text\":\"Their large, barrel-shaped cones grow upright on branches and break apart as they mature.\",\"citations\":[2]}],\"learnMore\":{\"title\":\"True Cedar (Cedrus)\",\"url\":\"https://treespnw.forestry.oregonstate.edu/conifer_genera/true_cedar.html\",\"source\":\"Oregon State University\"}},{\"id\":\"juniper\",\"scientific\":\"Juniperus\",\"common\":\"Juniper\",\"quickFacts\":[{\"text\":\"Juniper foliage can be either scale-like or needle-like, sometimes appearing together on the same tree.\",\"citations\":[2]},{\"text\":\"Their cones are fleshy and resemble berries, often turning blue when mature.\",\"citations\":[2]},{\"text\":\"Species that are commonly found in Oregon are: California juniper, Common juniper, Rocky Mountain juniper, and Western juniper. \",\"citations\":[1]}],\"learnMore\":{\"title\":\"Juniper (Juniperus)\",\"url\":\"https://treespnw.forestry.oregonstate.edu/conifer_genera/juniper.html\",\"source\":\"Oregon State University\"}},{\"id\":\"redcedar_arborvitae\",\"scientific\":\"Thuja\",\"common\":\"Western redcedar or Arborvitae\",\"quickFacts\":[{\"text\":\"There are five species of Arborvitae, our native species being the Western redcedar. Other species of Arborvitae are commonly planted as hedges.\",\"citations\":[1]},{\"text\":\"Its tiny, scale-like leaves overlap to form flat sprays.\",\"citations\":[2]},{\"text\":\"Its cones are a distinctive, duck-bill shape and stay on the tree long after its seeds are gone.\",\"citations\":[1,2]}],\"learnMore\":{\"title\":\"False Cedars (Calocedrus, Thuja, Chamaecyparis)\",\"url\":\"https://treespnw.forestry.oregonstate.edu/conifer_genera/false_cedars.html\",\"source\":\"Oregon State University\"}},{\"id\":\"incense_cedar\",\"scientific\":\"Calocedrus\",\"common\":\"Incense-cedar\",\"quickFacts\":[{\"text\":\"Incense-cedar has fragrant wood that is commonly used for pencils and other wood products.\",\"citations\":[1]},{\"text\":\"Its small cones resemble a ducks bill when closed, and a flying goose when opened.\",\"citations\":[1]}],\"learnMore\":{\"title\":\"False Cedars: Incense-cedar and Related Genera\",\"url\":\"https://treespnw.forestry.oregonstate.edu/conifer_genera/false_cedars.html\",\"source\":\"Oregon State University\"}},{\"id\":\"spruce\",\"scientific\":\"Picea\",\"common\":\"Spruce\",\"quickFacts\":[{\"text\":\"Their needles are generally stiff, prickly needles on wood pegs.\",\"citations\":[1]},{\"text\":\"Spruce cones hang downward from the branches and usually have thin, papery scales.\",\"citations\":[1]},{\"text\":\"Three spruce species are native to the Pacific Northwest: Sitka spruce, Engelmann spruce, and Brewer spruce.\",\"citations\":[1]}],\"learnMore\":{\"title\":\"Spruce (Picea)\",\"url\":\"https://treespnw.forestry.oregonstate.edu/conifer_genera/spruce.html\",\"source\":\"Oregon State University\"}},{\"id\":\"hemlock\",\"scientific\":\"Tsuga\",\"common\":\"Hemlock\",\"quickFacts\":[{\"text\":\"Hemlocks can be identified by their short needles and droopy leaders and branches.\",\"citations\":[1]},{\"text\":\"Two hemlock species are native to the Pacific Northwest: western hemlock and mountain hemlock.\",\"citations\":[1]}],\"learnMore\":{\"title\":\"Hemlock (Tsuga)\",\"url\":\"https://treespnw.forestry.oregonstate.edu/conifer_genera/hemlock.html\",\"source\":\"Oregon State University\"}},{\"id\":\"douglas_fir\",\"scientific\":\"Pseudotsuga\",\"common\":\"Douglas-fir\",\"quickFacts\":[{\"text\":\"Despite its name, Douglas-fir is not a true fir and belongs to its own genus, Pseudotsuga.\",\"citations\":[1]},{\"text\":\"Its cones have distinctive three-pointed bracts that extend beyond the cone scales.\",\"citations\":[1]},{\"text\":\"Douglas-fir is Oregon's state tree and is one of the most important timber trees in the Pacific Northwest.\",\"citations\":[1]}],\"learnMore\":{\"title\":\"Douglas-fir (Pseudotsuga)\",\"url\":\"https://treespnw.forestry.oregonstate.edu/conifer_genera/douglas_fir.html\",\"source\":\"Oregon State University\"}},{\"id\":\"alaska_cedar\",\"scientific\":\"Callitropsis nootkatensis\",\"common\":\"Alaska Cedar\",\"quickFacts\":[{\"text\":\"Alaska cedars are not true cedars.\",\"citations\":[1]},{\"text\":\"Alaska cedar is similar in appearance to Port-Orford-cedar; they are both native to the Pacific Northwest.\",\"citations\":[1]},{\"text\":\"Alaska cedar bark is gray and stringy, often hanging off of the tree.\",\"citations\":[1]}],\"learnMore\":{\"title\":\"Callitropsis nootkatensis\",\"url\":\"https://landscapeplants.oregonstate.edu/plants/callitropsis-nootkatensis-0\",\"source\":\"Oregon State University\"}},{\"id\":\"cypress\",\"scientific\":\"Cupressus\",\"common\":\"Cypress\",\"quickFacts\":[{\"text\":\"The four cypress found in Oregon are: Baker's cypress, Sargent's cypress, pygmy cypress, and McNab's cypress.\",\"citations\":[1]},{\"text\":\"Cypress in Oregon have many similar qualities: small stature, scale-like leaves, and woody cones.\",\"citations\":[1]},{\"text\":\"Cypresses from other regions are important cultivated plants because they are extremely drought tolerant.\",\"citations\":[2]}],\"learnMore\":{\"title\":\"Cypress (Cupressus)\",\"url\":\"https://treespnw.forestry.oregonstate.edu/conifer_genera/cypress.html\",\"source\":\"Oregon State University\"}},{\"id\":\"true_fir\",\"scientific\":\"Abies\",\"common\":\"True Fir\",\"quickFacts\":[{\"text\":\"On the upper branches of the tree, their cones grow upright rather than hanging downward.\",\"citations\":[2]},{\"text\":\"Unlike most conifers, true fir cones break apart while still attached to the tree, releasing their seeds and scales.\",\"citations\":[2]},{\"text\":\"Six true fir species are native to Oregon: California red fir, grand fir, noble fir, Pacific silver fir, subalpine fir, and white fir. \",\"citations\":[1]}],\"learnMore\":{\"title\":\"True Fir (Abies)\",\"url\":\"https://treespnw.forestry.oregonstate.edu/conifer_genera/true_fir.html\",\"source\":\"Oregon State University\"}},{\"id\":\"yew\",\"scientific\":\"Taxus\",\"common\":\"Yew\",\"quickFacts\":[{\"text\":\"Although they appear similar, yews not technically classified as conifers as they produce an aril rather than a cone.\",\"citations\":[1]},{\"text\":\"Pacific yew is the only yew species native to the Pacific Northwest.\",\"citations\":[1]},{\"text\":\"Their bark is thin, purple, and scaly.\",\"citations\":[2]}],\"learnMore\":{\"title\":\"Yew (Taxus)\",\"url\":\"https://treespnw.forestry.oregonstate.edu/conifer_genera/yew.html\",\"source\":\"Oregon State University\"}},{\"id\":\"redwood\",\"scientific\":\"Sequoia sempervirens\",\"common\":\"Redwood\",\"quickFacts\":[{\"text\":\"Redwood is the only living species in the genus Sequoia and is often confused with the giant sequoia and the dawn redwood.\",\"citations\":[1]},{\"text\":\"Redwood needles are needle-like, form two flat rows, and are about 1 inch long.\",\"citations\":[1]},{\"text\":\"Despite having many commercial uses, 80% of redwood forests are protected.\",\"citations\":[1]}],\"learnMore\":{\"title\":\"Redwood (Sequoia)\",\"url\":\"https://treespnw.forestry.oregonstate.edu/conifer_genera/redwood.html\",\"source\":\"Oregon State University\"}}],\"references\":[{\"id\":1,\"author\":\"Edward C. Jensen\",\"title\":\"Trees to Know in Oregon and Washington\",\"year\":2020},{\"id\":2,\"author\":\"Oregon State University, College of Forestry\",\"title\":\"Common Trees of the Pacific Northwest\",\"year\":null,\"url\":\"https://treespnw.forestry.oregonstate.edu/\"}]}");
 
 },{}],"6W7ns":[function(require,module,exports,__globalThis) {
 var $parcel$ReactRefreshHelpers$5363 = require("@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js");
@@ -19275,6 +19253,7 @@ $RefreshReg$(_c, "OptionComponent");
   globalThis.$RefreshSig$ = prevRefreshSig;
 }
 },{"react/jsx-dev-runtime":"dVPUn","../images":"5JreO","./Option.css":"hDZcd","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi"}],"5JreO":[function(require,module,exports,__globalThis) {
+// @ts-nocheck 
 var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
 parcelHelpers.defineInteropFlag(exports);
 parcelHelpers.export(exports, "imageKey", ()=>imageKey);
@@ -19304,6 +19283,28 @@ var _alaskaCedarConePng = require("url:./img/alaska_cedar_cone.png");
 var _alaskaCedarConePngDefault = parcelHelpers.interopDefault(_alaskaCedarConePng);
 var _juniperConesPng = require("url:./img/juniper_cones.png");
 var _juniperConesPngDefault = parcelHelpers.interopDefault(_juniperConesPng);
+var _woodyConesPng = require("url:./img/woody_cones.png");
+var _woodyConesPngDefault = parcelHelpers.interopDefault(_woodyConesPng);
+var _sprucePegsPng = require("url:./img/spruce_pegs.png");
+var _sprucePegsPngDefault = parcelHelpers.interopDefault(_sprucePegsPng);
+var _dougFirBranchPng = require("url:./img/doug_fir_branch.png");
+var _dougFirBranchPngDefault = parcelHelpers.interopDefault(_dougFirBranchPng);
+var _abiesBudsPng = require("url:./img/abies_buds.png");
+var _abiesBudsPngDefault = parcelHelpers.interopDefault(_abiesBudsPng);
+var _redwoodBudsPng = require("url:./img/redwood_buds.png");
+var _redwoodBudsPngDefault = parcelHelpers.interopDefault(_redwoodBudsPng);
+var _redwoodNeedlesPng = require("url:./img/redwood_needles.png");
+var _redwoodNeedlesPngDefault = parcelHelpers.interopDefault(_redwoodNeedlesPng);
+var _hemlockNeedlesPng = require("url:./img/hemlock_needles.png");
+var _hemlockNeedlesPngDefault = parcelHelpers.interopDefault(_hemlockNeedlesPng);
+var _yewNeedlesUnderPng = require("url:./img/yew_needles_under.png");
+var _yewNeedlesUnderPngDefault = parcelHelpers.interopDefault(_yewNeedlesUnderPng);
+var _sitkaSprucePng = require("url:./img/sitka_spruce.png");
+var _sitkaSprucePngDefault = parcelHelpers.interopDefault(_sitkaSprucePng);
+var _hemlockBranchPng = require("url:./img/hemlock_branch.png");
+var _hemlockBranchPngDefault = parcelHelpers.interopDefault(_hemlockBranchPng);
+var _cypressConesPng = require("url:./img/cypress_cones.png");
+var _cypressConesPngDefault = parcelHelpers.interopDefault(_cypressConesPng);
 const imageKey = {
     "needles": (0, _needlesJpgDefault.default),
     "scales": (0, _scalesJpgDefault.default),
@@ -19317,10 +19318,21 @@ const imageKey = {
     "rosebud_cones": (0, _rosebudConesPngDefault.default),
     "true_cedar": (0, _trueCedarPngDefault.default),
     "alaska_cedar_cone": (0, _alaskaCedarConePngDefault.default),
-    "juniper_cones": (0, _juniperConesPngDefault.default)
+    "juniper_cones": (0, _juniperConesPngDefault.default),
+    "woody_cones": (0, _woodyConesPngDefault.default),
+    "spruce_pegs": (0, _sprucePegsPngDefault.default),
+    "doug_fir_branch": (0, _dougFirBranchPngDefault.default),
+    "abies_buds": (0, _abiesBudsPngDefault.default),
+    "redwood_buds": (0, _redwoodBudsPngDefault.default),
+    "redwood_needles": (0, _redwoodNeedlesPngDefault.default),
+    "hemlock_needles": (0, _hemlockNeedlesPngDefault.default),
+    "yew_needles_under": (0, _yewNeedlesUnderPngDefault.default),
+    "sitka_spruce": (0, _sitkaSprucePngDefault.default),
+    "hemlock_branch": (0, _hemlockBranchPngDefault.default),
+    "cypress_cones": (0, _cypressConesPngDefault.default)
 };
 
-},{"url:./img/needles.jpg":"82l7s","url:./img/scales.jpg":"jBJJY","url:./img/bundles.png":"jlO73","url:./img/single_needles.png":"jCRmI","url:./img/ten_needles.png":"7Sl2d","url:./img/sequoia.png":"c9cC9","url:./img/soft_needles.png":"jIzHZ","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","url:./img/soft_scales.png":"f3X4q","url:./img/incense_cedar_cone.png":"kbE1S","url:./img/rosebud_cones.png":"eoAkX","url:./img/true_cedar.png":"iNyRk","url:./img/alaska_cedar_cone.png":"8m4YV","url:./img/juniper_cones.png":"gHvzZ"}],"82l7s":[function(require,module,exports,__globalThis) {
+},{"url:./img/needles.jpg":"82l7s","url:./img/scales.jpg":"jBJJY","url:./img/bundles.png":"jlO73","url:./img/single_needles.png":"jCRmI","url:./img/ten_needles.png":"7Sl2d","url:./img/sequoia.png":"c9cC9","url:./img/soft_needles.png":"jIzHZ","url:./img/soft_scales.png":"f3X4q","url:./img/incense_cedar_cone.png":"kbE1S","url:./img/rosebud_cones.png":"eoAkX","url:./img/true_cedar.png":"iNyRk","url:./img/alaska_cedar_cone.png":"8m4YV","url:./img/juniper_cones.png":"gHvzZ","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","url:./img/woody_cones.png":"88lxN","url:./img/spruce_pegs.png":"4WmVo","url:./img/doug_fir_branch.png":"Y1WX1","url:./img/abies_buds.png":"021PO","url:./img/redwood_buds.png":"1aq0F","url:./img/redwood_needles.png":"a3ae1","url:./img/hemlock_needles.png":"2x27o","url:./img/yew_needles_under.png":"lsfnS","url:./img/sitka_spruce.png":"jCcmp","url:./img/hemlock_branch.png":"5bUxZ","url:./img/cypress_cones.png":"ble0Q"}],"82l7s":[function(require,module,exports,__globalThis) {
 module.exports = module.bundle.resolve("needles.d1f9618b.jpg") + "?" + Date.now();
 
 },{}],"jBJJY":[function(require,module,exports,__globalThis) {
@@ -19340,6 +19352,24 @@ module.exports = module.bundle.resolve("sequoia.aa2126e8.png") + "?" + Date.now(
 
 },{}],"jIzHZ":[function(require,module,exports,__globalThis) {
 module.exports = module.bundle.resolve("soft_needles.289f3ca0.png") + "?" + Date.now();
+
+},{}],"f3X4q":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("soft_scales.1ce16205.png") + "?" + Date.now();
+
+},{}],"kbE1S":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("incense_cedar_cone.6dba60b2.png") + "?" + Date.now();
+
+},{}],"eoAkX":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("rosebud_cones.d114b055.png") + "?" + Date.now();
+
+},{}],"iNyRk":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("true_cedar.8f69e400.png") + "?" + Date.now();
+
+},{}],"8m4YV":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("alaska_cedar_cone.3a52211e.png") + "?" + Date.now();
+
+},{}],"gHvzZ":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("juniper_cones.2b56c1f9.png") + "?" + Date.now();
 
 },{}],"jnFvT":[function(require,module,exports,__globalThis) {
 exports.interopDefault = function(a) {
@@ -19371,23 +19401,38 @@ exports.export = function(dest, destName, get) {
     });
 };
 
-},{}],"f3X4q":[function(require,module,exports,__globalThis) {
-module.exports = module.bundle.resolve("soft_scales.1ce16205.png") + "?" + Date.now();
+},{}],"88lxN":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("woody_cones.23024f35.png") + "?" + Date.now();
 
-},{}],"kbE1S":[function(require,module,exports,__globalThis) {
-module.exports = module.bundle.resolve("incense_cedar_cone.6dba60b2.png") + "?" + Date.now();
+},{}],"4WmVo":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("spruce_pegs.1f875d9f.png") + "?" + Date.now();
 
-},{}],"eoAkX":[function(require,module,exports,__globalThis) {
-module.exports = module.bundle.resolve("rosebud_cones.d114b055.png") + "?" + Date.now();
+},{}],"Y1WX1":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("doug_fir_branch.e5763b9f.png") + "?" + Date.now();
 
-},{}],"iNyRk":[function(require,module,exports,__globalThis) {
-module.exports = module.bundle.resolve("true_cedar.8f69e400.png") + "?" + Date.now();
+},{}],"021PO":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("abies_buds.7fb8bfb7.png") + "?" + Date.now();
 
-},{}],"8m4YV":[function(require,module,exports,__globalThis) {
-module.exports = module.bundle.resolve("alaska_cedar_cone.3a52211e.png") + "?" + Date.now();
+},{}],"1aq0F":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("redwood_buds.43b7c4c1.png") + "?" + Date.now();
 
-},{}],"gHvzZ":[function(require,module,exports,__globalThis) {
-module.exports = module.bundle.resolve("juniper_cones.2b56c1f9.png") + "?" + Date.now();
+},{}],"a3ae1":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("redwood_needles.4c7789be.png") + "?" + Date.now();
+
+},{}],"2x27o":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("hemlock_needles.ed25902d.png") + "?" + Date.now();
+
+},{}],"lsfnS":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("yew_needles_under.41589611.png") + "?" + Date.now();
+
+},{}],"jCcmp":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("sitka_spruce.1c7bbbdd.png") + "?" + Date.now();
+
+},{}],"5bUxZ":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("hemlock_branch.f53569dc.png") + "?" + Date.now();
+
+},{}],"ble0Q":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("cypress_cones.8342f29b.png") + "?" + Date.now();
 
 },{}],"hDZcd":[function() {},{}],"7h6Pi":[function(require,module,exports,__globalThis) {
 "use strict";
@@ -21667,158 +21712,183 @@ function $da9882e673ac146b$var$ErrorOverlay() {
     return null;
 }
 
-},{"@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"bOo5g":[function(require,module,exports,__globalThis) {
-var $parcel$ReactRefreshHelpers$7783 = require("@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js");
-$parcel$ReactRefreshHelpers$7783.init();
+},{"@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"6n0o6":[function() {},{}],"4LzOi":[function(require,module,exports,__globalThis) {
+var $parcel$ReactRefreshHelpers$cb77 = require("@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js");
+$parcel$ReactRefreshHelpers$cb77.init();
 var prevRefreshReg = globalThis.$RefreshReg$;
 var prevRefreshSig = globalThis.$RefreshSig$;
-$parcel$ReactRefreshHelpers$7783.prelude(module);
+$parcel$ReactRefreshHelpers$cb77.prelude(module);
 
 try {
 var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
 parcelHelpers.defineInteropFlag(exports);
-parcelHelpers.export(exports, "getResultById", ()=>getResultById);
+parcelHelpers.export(exports, "ResultsComponent", ()=>ResultsComponent);
 var _jsxDevRuntime = require("react/jsx-dev-runtime");
-var _yew = require("./yew");
-const resultsKey = {
-    yew: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _yew.Yew), {}, void 0, false, {
-        fileName: "src/components/results/index.tsx",
-        lineNumber: 4,
-        columnNumber: 10
-    }, undefined)
-};
-const getResultById = (id)=>{
-    return resultsKey[id] ? resultsKey[id] : null;
-};
-
-  $parcel$ReactRefreshHelpers$7783.postlude(module);
-} finally {
-  globalThis.$RefreshReg$ = prevRefreshReg;
-  globalThis.$RefreshSig$ = prevRefreshSig;
-}
-},{"react/jsx-dev-runtime":"dVPUn","./yew":"fZfJO","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi"}],"fZfJO":[function(require,module,exports,__globalThis) {
-var $parcel$ReactRefreshHelpers$c6da = require("@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js");
-$parcel$ReactRefreshHelpers$c6da.init();
-var prevRefreshReg = globalThis.$RefreshReg$;
-var prevRefreshSig = globalThis.$RefreshSig$;
-$parcel$ReactRefreshHelpers$c6da.prelude(module);
-
-try {
-var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
-parcelHelpers.defineInteropFlag(exports);
-parcelHelpers.export(exports, "Yew", ()=>Yew);
-var _jsxDevRuntime = require("react/jsx-dev-runtime");
-function Yew() {
-    return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-        className: "result",
-        children: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-            className: "columns",
-            children: [
-                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-                    className: "imageColumn"
-                }, void 0, false, {
-                    fileName: "src/components/results/yew.tsx",
-                    lineNumber: 6,
-                    columnNumber: 13
-                }, this),
-                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-                    className: "textColumn",
+var _resultsCss = require("./Results.css");
+function ResultsComponent({ common, scientific, quickFacts, learnMore, referencesData }) {
+    const renderCitations = (citations = [])=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _jsxDevRuntime.Fragment), {
+            children: citations.map((citationId, index)=>{
+                return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
                     children: [
-                        /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("h3", {
-                            children: "Quick facts"
-                        }, void 0, false, {
-                            fileName: "src/components/results/yew.tsx",
-                            lineNumber: 10,
-                            columnNumber: 17
-                        }, this),
-                        /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("ul", {
-                            children: [
-                                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
-                                    children: "Yew is a genus of about 8 species"
-                                }, void 0, false, {
-                                    fileName: "src/components/results/yew.tsx",
-                                    lineNumber: 12,
-                                    columnNumber: 21
-                                }, this),
-                                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
-                                    children: "They are native to North America, Europe and Asia"
-                                }, void 0, false, {
-                                    fileName: "src/components/results/yew.tsx",
-                                    lineNumber: 13,
-                                    columnNumber: 21
-                                }, this),
-                                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
-                                    children: "It's fruit is not actually a cone, but an aril"
-                                }, void 0, false, {
-                                    fileName: "src/components/results/yew.tsx",
-                                    lineNumber: 14,
-                                    columnNumber: 21
-                                }, this),
-                                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
-                                    children: "Only one species, the Pacific Yew, is Native to the Northwest"
-                                }, void 0, false, {
-                                    fileName: "src/components/results/yew.tsx",
-                                    lineNumber: 15,
-                                    columnNumber: 21
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "src/components/results/yew.tsx",
-                            lineNumber: 11,
-                            columnNumber: 17
-                        }, this),
-                        /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("h3", {
-                            children: [
-                                "Pacific Yew (",
-                                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
-                                    className: "italic",
-                                    children: "Taxus brevifolia"
-                                }, void 0, false, {
-                                    fileName: "src/components/results/yew.tsx",
-                                    lineNumber: 17,
-                                    columnNumber: 34
-                                }, this),
-                                ")"
-                            ]
-                        }, void 0, true, {
-                            fileName: "src/components/results/yew.tsx",
-                            lineNumber: 17,
-                            columnNumber: 17
-                        }, this),
-                        /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                            children: "The pacific yew... write some more!"
-                        }, void 0, false, {
-                            fileName: "src/components/results/yew.tsx",
-                            lineNumber: 18,
-                            columnNumber: 17
-                        }, this)
+                        "[",
+                        citationId,
+                        "]"
                     ]
-                }, void 0, true, {
-                    fileName: "src/components/results/yew.tsx",
+                }, `${citationId}-${index}`, true, {
+                    fileName: "src/components/Results.tsx",
                     lineNumber: 9,
                     columnNumber: 13
-                }, this)
-            ]
-        }, void 0, true, {
-            fileName: "src/components/results/yew.tsx",
-            lineNumber: 5,
-            columnNumber: 9
-        }, this)
-    }, void 0, false, {
-        fileName: "src/components/results/yew.tsx",
-        lineNumber: 4,
-        columnNumber: 5
+                }, this);
+            })
+        }, void 0, false);
+    return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("main", {
+        className: "container",
+        children: [
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("h1", {
+                className: "pageTitle libreBaskerville",
+                children: [
+                    "You're looking at a ",
+                    common
+                ]
+            }, void 0, true, {
+                fileName: "src/components/Results.tsx",
+                lineNumber: 21,
+                columnNumber: 9
+            }, this),
+            scientific && /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("h2", {
+                className: "subtitle libreBaskerville italic",
+                children: [
+                    "(",
+                    scientific,
+                    ")"
+                ]
+            }, void 0, true, {
+                fileName: "src/components/Results.tsx",
+                lineNumber: 22,
+                columnNumber: 24
+            }, this),
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("section", {
+                className: "quick-facts",
+                children: [
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("h3", {
+                        className: "subtitle libreBaskerville",
+                        children: "Quick Facts"
+                    }, void 0, false, {
+                        fileName: "src/components/Results.tsx",
+                        lineNumber: 24,
+                        columnNumber: 13
+                    }, this),
+                    quickFacts?.length > 0 && /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("ul", {
+                        children: quickFacts.map((fact, index)=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
+                                children: [
+                                    fact.text,
+                                    " ",
+                                    renderCitations(fact.citations)
+                                ]
+                            }, index, true, {
+                                fileName: "src/components/Results.tsx",
+                                lineNumber: 29,
+                                columnNumber: 17
+                            }, this))
+                    }, void 0, false, {
+                        fileName: "src/components/Results.tsx",
+                        lineNumber: 27,
+                        columnNumber: 13
+                    }, this),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
+                        href: learnMore.url,
+                        target: "_blank",
+                        rel: "noopener noreferrer",
+                        className: "learnMore libreBaskerville",
+                        children: [
+                            "Learn more about ",
+                            scientific,
+                            " from ",
+                            learnMore.source
+                        ]
+                    }, void 0, true, {
+                        fileName: "src/components/Results.tsx",
+                        lineNumber: 35,
+                        columnNumber: 13
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "src/components/Results.tsx",
+                lineNumber: 23,
+                columnNumber: 9
+            }, this),
+            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("section", {
+                className: "references",
+                children: [
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("h3", {
+                        className: "subtitle libreBaskerville",
+                        children: "References"
+                    }, void 0, false, {
+                        fileName: "src/components/Results.tsx",
+                        lineNumber: 45,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("ol", {
+                        children: referencesData.map((reference)=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
+                                children: [
+                                    reference.author,
+                                    ".",
+                                    " ",
+                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("em", {
+                                        children: reference.title
+                                    }, void 0, false, {
+                                        fileName: "src/components/Results.tsx",
+                                        lineNumber: 53,
+                                        columnNumber: 15
+                                    }, this),
+                                    ".",
+                                    reference.publisher && ` ${reference.publisher}.`,
+                                    reference.year && ` ${reference.year}.`,
+                                    " ",
+                                    reference.url && /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
+                                        className: "viewSource",
+                                        href: reference.url,
+                                        target: "_blank",
+                                        rel: "noopener noreferrer",
+                                        children: "View source \u2197"
+                                    }, void 0, false, {
+                                        fileName: "src/components/Results.tsx",
+                                        lineNumber: 60,
+                                        columnNumber: 17
+                                    }, this)
+                                ]
+                            }, reference.id, true, {
+                                fileName: "src/components/Results.tsx",
+                                lineNumber: 49,
+                                columnNumber: 13
+                            }, this))
+                    }, void 0, false, {
+                        fileName: "src/components/Results.tsx",
+                        lineNumber: 47,
+                        columnNumber: 9
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "src/components/Results.tsx",
+                lineNumber: 44,
+                columnNumber: 10
+            }, this)
+        ]
+    }, void 0, true, {
+        fileName: "src/components/Results.tsx",
+        lineNumber: 20,
+        columnNumber: 7
     }, this);
 }
-_c = Yew;
+_c = ResultsComponent;
 var _c;
-$RefreshReg$(_c, "Yew");
+$RefreshReg$(_c, "ResultsComponent");
 
-  $parcel$ReactRefreshHelpers$c6da.postlude(module);
+  $parcel$ReactRefreshHelpers$cb77.postlude(module);
 } finally {
   globalThis.$RefreshReg$ = prevRefreshReg;
   globalThis.$RefreshSig$ = prevRefreshSig;
 }
-},{"react/jsx-dev-runtime":"dVPUn","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi"}],"6n0o6":[function() {},{}]},["7KwkS","4dmnR"], "4dmnR", "parcelRequiree135", {}, "./", "/", "http://localhost:1234")
+},{"react/jsx-dev-runtime":"dVPUn","./Results.css":"lAoUM","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi"}],"lAoUM":[function() {},{}]},["7KwkS","4dmnR"], "4dmnR", "parcelRequiree135", {}, "./", "/", "http://localhost:1234")
 
 //# sourceMappingURL=conifers-of-oregon.6efbc4f8.js.map

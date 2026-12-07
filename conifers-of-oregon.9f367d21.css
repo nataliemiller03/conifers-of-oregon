@@ -5,8 +5,12 @@
 .optionTitle {
   color: #202f24;
   box-sizing: border-box;
+  justify-content: center;
+  align-items: center;
   max-width: 300px;
+  min-height: 50px;
   padding: 7px 15px;
+  display: flex;
 }
 
 .imageWrapper {
@@ -67,15 +71,28 @@ html, body {
   display: flex;
 }
 
+.option {
+  flex-direction: column;
+  height: 100%;
+  display: flex;
+}
+
 .optionButton {
   cursor: pointer;
+  appearance: none;
   background-color: #e4e2db;
   border: 0;
   outline: 0;
-  flex-direction: column;
+  height: 100%;
   margin: 0;
   padding: 0;
-  display: flex;
+}
+
+li {
+  color: #e4e2db;
+  margin-bottom: 1rem;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
 }
 
 @media (width < 700px) {
@@ -96,5 +113,22 @@ html, body {
     background-position: 0 100%;
     background-size: cover;
   }
+}
+
+h3.subtitle {
+  text-align: left;
+  color: #efe4bd;
+  margin-top: 3rem;
+  margin-bottom: 1rem;
+}
+
+.learnMore, .viewSource {
+  color: #efe4bd;
+  font-weight: bold;
+}
+
+.learnMore {
+  margin-top: 2rem;
+  display: inline-block;
 }
 /*# sourceMappingURL=conifers-of-oregon.9f367d21.css.map */
