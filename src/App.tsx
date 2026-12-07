@@ -61,7 +61,9 @@ export function App() {
 
   return (
     <div className="container">
-      <h1 className="pageTitle libreBaskerville">Conifers of Oregon</h1>
+      <h1 className="pageTitle libreBaskerville">
+        Conifers of Oregon
+      </h1>
       <h2 className="subtitle libreBaskerville">What do you see?</h2>
       <div className="options">
         {currentStep && currentStep.options.map(option => (
