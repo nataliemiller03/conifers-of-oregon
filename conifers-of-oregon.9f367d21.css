@@ -107,6 +107,8 @@ html, body {
 
 li {
   color: #e4e2db;
+  word-wrap: break-word;
+  max-width: 100%;
   margin-bottom: 1rem;
   font-family: Arial, sans-serif;
   line-height: 1.5;
