@@ -30,7 +30,6 @@ export const imageKey = {
     "single": single,
     "sequoia": sequoia,
     "soft_needles": softNeedles,
-    "soft_scales": softScales,
     "incense_cedar_cone": incenseCedarCone,
     "rosebud_cones": rosebudCones,
     "true_cedar": trueCedar,
