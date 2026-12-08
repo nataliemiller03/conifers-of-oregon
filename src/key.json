@@ -63,7 +63,7 @@
                 "id": "4b",
                 "title": "clusters greater than 10",
                 "destination": "7",
-                "img": "true_cedar"
+                "img": "many_bundles"
             }
         ]
     },
@@ -97,7 +97,7 @@
                 "id": "6b",
                 "title": "cones not round",
                 "destination": "10",
-                "img": "incense_cedar_cone"
+                "img": "rosebud_cones"
             }
         ]
     },
@@ -279,7 +279,7 @@
                 "id": "16b",
                 "title": "needles blunt",
                 "destination": "hemlock",
-                "img": "hemlock_needles"
+                "img": "hemlock_branch"
             }
         ]
     }

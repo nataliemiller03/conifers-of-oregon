@@ -17,11 +17,11 @@ import dFir from "url:./img/doug_fir_branch.png"
 import abiesBuds from "url:./img/abies_buds.png"
 import redwoodBuds from "url:./img/redwood_buds.png"
 import redwoodNeedles from "url:./img/redwood_needles.png"
-import hemlockNeedles from "url:./img/hemlock_needles.png"
 import yewUnder from "url:./img/yew_needles_under.png"
 import sitkaSpruce from "url:./img/sitka_spruce.png"
 import hemlockBranch from "url:./img/hemlock_branch.png"
 import cypressCones from "url:./img/cypress_cones.png";
+import manyBundles from "url:./img/many_bundles.png";
 
 export const imageKey = {
     "needles": needles,
@@ -41,9 +41,9 @@ export const imageKey = {
     "abies_buds": abiesBuds,
     "redwood_buds": redwoodBuds,
     "redwood_needles": redwoodNeedles,
-    "hemlock_needles": hemlockNeedles,
     "yew_needles_under": yewUnder,
     "sitka_spruce": sitkaSpruce,
     "hemlock_branch": hemlockBranch,
-    "cypress_cones": cypressCones
+    "cypress_cones": cypressCones,
+    "many_bundles": manyBundles
 }
