@@ -6,7 +6,6 @@ import bundles from "url:./img/bundles.png";
 import single from "url:./img/single.png"
 import sequoia from "url:./img/sequoia.png";
 import softNeedles from "url:./img/soft_needles.png";
-import softScales from "url:./img/soft_scales.png";
 import incenseCedarCone from "url:./img/incense_cedar_cone.png";
 import rosebudCones from "url:./img/rosebud_cones.png";
 import trueCedar from "url:./img/true_cedar.png";
