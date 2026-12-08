@@ -28,7 +28,6 @@ export const imageKey = {
     "scales": scales,
     "bundles": bundles,
     "single": single,
-    "ten_needles": tenNeedles,
     "sequoia": sequoia,
     "soft_needles": softNeedles,
     "soft_scales": softScales,
