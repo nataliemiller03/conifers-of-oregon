@@ -57,7 +57,7 @@ export function ResultsComponent({ common, scientific, quickFacts, learnMore, re
                     target="_blank"
                     rel="noopener noreferrer"
                 >
-                    View source ↗
+                    {' '}View source ↗
                 </a>
               )}
             </li>

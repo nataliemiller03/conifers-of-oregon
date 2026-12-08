@@ -71,6 +71,8 @@ li {
     font-family: Arial, sans-serif;
     margin-bottom: 1rem;
     line-height: 1.5;
+    max-width: 100%;
+    word-wrap: break-word;
 }
 
 @media (width < 700px) {
