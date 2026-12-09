@@ -108,10 +108,11 @@ html, body {
   appearance: none;
   background-color: #e4e2db;
   border: 0;
-  outline: 0;
+  outline: 3px solid #0000;
   height: 100%;
   margin: 0;
   padding: 0;
+  transition: outline-color .2s ease-in;
 }
 
 li {
@@ -140,6 +141,16 @@ li {
   html, body {
     background-position: 0 100%;
     background-size: cover;
+  }
+
+  .container {
+    padding: 40px 26px;
+  }
+}
+
+@media (any-hover: hover) {
+  .optionButton:hover {
+    outline-color: #e4e2db;
   }
 }
 /*# sourceMappingURL=conifers-of-oregon.9f367d21.css.map */
