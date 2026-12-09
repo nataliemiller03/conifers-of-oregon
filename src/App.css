@@ -73,8 +73,9 @@ html, body {
     margin: 0;
     appearance: none;
     height: 100%;
+    outline: 3px solid transparent;
+    transition: outline-color 200ms ease-in;
 }
-
 
 li {
     color: #e4e2db;
@@ -99,5 +100,14 @@ li {
     html, body {
         background-size: cover;
         background-position: left bottom;
+    }
+    .container {
+        padding: 40px 26px;
+    }
+}
+
+@media (any-hover:hover) {
+    .optionButton:hover {
+        outline-color: #e4e2db;
     }
 }
