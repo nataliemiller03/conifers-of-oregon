@@ -89,10 +89,18 @@ html, body {
   display: flex;
 }
 
-.option {
+.option, .option-wrap {
   flex-direction: column;
   height: 100%;
   display: flex;
+}
+
+.credit {
+  color: #e4e2db;
+  max-width: 300px;
+  margin-top: 10px;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
 }
 
 .optionButton {
