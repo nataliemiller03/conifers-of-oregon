@@ -9,7 +9,6 @@ import softNeedles from "url:./img/soft_needles.png";
 import incenseCedarCone from "url:./img/incense_cedar_cone.png";
 import rosebudCones from "url:./img/rosebud_cones.png";
 import trueCedar from "url:./img/true_cedar.png";
-import alaskaCedarCone from "url:./img/alaska_cedar_cone.png";
 import juniperCones from "url:./img/juniper_cones.png";
 import woodyCones from "url:./img/woody_cones.png";
 import sprucePegs from "url:./img/spruce_pegs.png";
@@ -33,7 +32,6 @@ export const imageKey = {
     "incense_cedar_cone": incenseCedarCone,
     "rosebud_cones": rosebudCones,
     "true_cedar": trueCedar,
-    "alaska_cedar_cone": alaskaCedarCone,
     "juniper_cones": juniperCones,
     "woody_cones": woodyCones,
     "spruce_pegs": sprucePegs,

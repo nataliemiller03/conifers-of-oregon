@@ -49,10 +49,19 @@ html, body {
     justify-content: center;
 }
 
-.option {
+.option,
+.option-wrap {
     display: flex;
     height: 100%;
     flex-direction: column;
+}
+
+.credit {
+    max-width: 300px;
+    color: #e4e2db;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    margin-top: 10px;
 }
 
 .optionButton {

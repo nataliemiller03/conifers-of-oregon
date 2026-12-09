@@ -67,13 +67,17 @@ export function App() {
       <h2 className="subtitle libreBaskerville">What do you see?</h2>
       <div className="options">
         {currentStep && currentStep.options.map(option => (
-          <button
-            className="optionButton"
-            key={option.id}
-            onClick={() => navigateToStep(option.destination)}
-          >
-            <OptionComponent {...option} />
-          </button>
+          <div className="option-wrap" key={option.id}>
+            <button
+              className="optionButton"
+              
+              onClick={() => navigateToStep(option.destination)}
+            >
+              <OptionComponent {...option} />
+              
+            </button>
+            {option.img === "juniper_cones" && <span className='credit'>Image credit: <a href="https://commons.wikimedia.org/wiki/File:Juniper_berries_lush.jpg">Dcrjsr</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons</span>}
+          </div>
         ))}
       </div>
     </div>

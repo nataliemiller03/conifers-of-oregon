@@ -91,7 +91,7 @@
                 "id": "6a",
                 "title": "cones round",
                 "destination": "9",
-                "img": "alaska_cedar_cone"
+                "img": "cypress_cones"
             },
             {
                 "id": "6b",
@@ -218,7 +218,7 @@
                 "id": "13a",
                 "title": "cones under 1/2 inch diameter",
                 "destination": "alaska_cedar",
-                "img": "alaska_cedar_cone"
+                "img": "woody_cones"
             },
             {
                 "id": "13b",
